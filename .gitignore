@@ -17,3 +17,8 @@ experiments/caching/article/
 experiments/caching/results/raw/
 experiments/caching/results/state.backup.json
 experiments/caching/results/go.pid
+
+# macOS metadata and local-only outputs
+.DS_Store
+/Claude outputs/
+/substack-covers/
