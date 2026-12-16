@@ -1,4 +1,19 @@
-# Sync vs batch API cost harness
+# AI cost experiments
+
+A series of experiments that test claims about AI costs with real API runs.
+
+This repo was renamed from `batch-processing-test`.
+
+| Experiment | Question tested | Folder | Post |
+|---|---|---|---|
+| Batch | What does a workload cost through the batch APIs versus standard calls? | repo root (`run.py`, [`results/`](results/)) | _link to come_ |
+| Thinking | Does more thinking buy accuracy? | [`experiments/thinking/`](experiments/thinking/) | _link to come_ |
+| Cost per right answer | Is the cheapest model per token also the cheapest per correct answer? | [`experiments/thinking/`](experiments/thinking/) (same runs) | _link to come_ |
+| Fable vs Opus token use | Does Fable 5.2 spend more tokens than Opus 5.5? | [`experiments/fable-probe/`](experiments/fable-probe/) | _link to come_ |
+| Caching | Does prompt caching stack with the batch discount? | [`experiments/caching/`](experiments/caching/) | _link to come_ |
+| Routing (in progress) | What do mistakes cost when a router picks the model and effort level? | `experiments/routing/` | _link to come_ |
+
+## Experiment 1: what does the batch API save?
 
 Sends the same 1,000 short support-ticket classification prompts through the batch
 APIs of Anthropic, OpenAI and Google Gemini, runs 20 of them synchronously for
@@ -10,7 +25,7 @@ comparison, and reports what the workload cost at batch prices versus standard p
 | OpenAI | `gpt-5.4-mini` | Batch API, JSONL file upload, `/v1/chat/completions` |
 | Gemini | `gemini-3.8-flash` | Batch Mode, inline requests |
 
-## Results (run of 2026-11-11)
+### Results (run of 2026-11-11)
 
 1,000 requests per provider, one run each. Full tables and the prices used are in
 [`results/summary.md`](results/summary.md); raw per-request data is alongside it.
@@ -39,7 +54,7 @@ Notes on this run:
   2026-12-31.
 - Total spend was about $0.19 at list prices, including the three sync samples.
 
-## Setup
+### Setup
 
 ```bash
 python3 -m venv .venv
@@ -57,7 +72,7 @@ export GEMINI_API_KEY=...      # GOOGLE_API_KEY also works
 A provider without a key is skipped, so you can run them one at a time.
 Gemini batch needs a paid-tier key.
 
-## Run
+### Run
 
 ```bash
 .venv/bin/python run.py --dry-run     # cost estimates only, no API calls
@@ -85,7 +100,7 @@ Useful flags:
 
 To rerun from scratch, delete `results/` (or pass `--fresh`).
 
-## Output
+### Output
 
 | File | Contents |
 |---|---|
@@ -95,7 +110,7 @@ To rerun from scratch, delete `results/` (or pass `--fresh`).
 | `results/state.json` | batch ids, submission and completion timestamps, final request counts |
 | `data/tickets.jsonl` | the generated dataset (`id`, `text`, `label`) |
 
-## How costs are computed
+### How costs are computed
 
 Token counts come from each provider's own usage fields on every successful batch
 result. They are multiplied by the list prices in [`prices.yaml`](prices.yaml):
@@ -123,7 +138,7 @@ Things to know before quoting the numbers:
   discourage setting temperature), so sync-vs-batch label agreement is a spot
   check, not a determinism test.
 
-## Dataset
+### Dataset
 
 `dataset.py` generates 1,000 unique synthetic tickets from templates with a fixed
 seed (42) across five categories: billing, technical, account, shipping, general.
