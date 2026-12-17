@@ -13,6 +13,7 @@ experiments/fable-probe/v2/results/raw/
 # article drafting material (brief + images) stays local
 experiments/fable-probe/article/
 experiments/caching/article/
+experiments/routing/article/
 # caching experiment: raw per-request responses (~10 MB) and run scratch files stay local
 experiments/caching/results/raw/
 experiments/caching/results/state.backup.json
