@@ -1,4 +1,6 @@
-# Routing by model and effort level
+# Experiment 5: what do a router's mistakes cost?
+
+Part of [AI cost experiments](../../README.md). Run the commands from the repo's main folder, after the [setup](../../README.md#setup).
 
 Can a cheap model decide which questions need an expensive one, and what do the router's mistakes
 cost? Full results are in [results/summary.md](results/summary.md).
@@ -8,6 +10,30 @@ effort, had the lowest total loss of any real strategy: $4.04 on 950 test questi
 sending everything to Opus low and $5.88 for sending everything to Haiku. Total loss is API cost plus an
 assumed $0.10 per wrong answer. The lead over Opus low held when questions with doubtful answer keys were
 removed. The lead over Haiku became uncertain.
+
+## Results (run of 2026-12-16 and 17 UTC)
+
+Total loss is API cost at standard prices plus an assumed $0.10 per wrong answer, on the 950
+questions in the other half. Both routers fall back to Opus low. Full tables are in
+[`experiments/routing/results/summary.md`](results/summary.md).
+
+| Strategy | Right | API cost | Total loss |
+|---|---:|---:|---:|
+| Perfect router (knows every answer) | 925 | $0.22 | $2.72 |
+| **Router B, checks the answer** | **918.3** | **$0.87** | **$4.04** |
+| All Opus low | 920 | $1.82 | $4.82 |
+| Router A, reads the question | 911.7 | $1.23 | $5.06 |
+| All Haiku | 892 | $0.08 | $5.88 |
+| All Opus high | 910 | $2.29 | $6.29 |
+
+- **Router B beat all Opus low by $0.79** (95% interval $0.54 to $1.00). Router A did not beat it.
+- **Most of Router B's waste was caution.** It sent a third of the questions Haiku had right to Opus.
+- **It depends on what a wrong answer costs.** All Haiku was best up to $0.02, Router B from $0.03 to
+  $0.50, and all Opus low from $0.70.
+- **Many answer keys are doubtful.** Two AI reviews doubted 40 of the 65 hard questions between them.
+  Without doubtful questions, the lead over all Opus low held ($0.79 to $0.87), but the lead over all
+  Haiku became uncertain. No person has checked the reviews.
+- **Spend:** $5.12 in batches, which matches the billing dashboard to the cent.
 
 ## What was tested
 
