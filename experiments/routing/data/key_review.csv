@@ -1,0 +1,95 @@
+id,verdict,reason
+hard__h-180,ok,"Sister was 2 at 6, so the gap is 4 and she is 20"
+compute__c-004,ok,Recounted: 390
+compute__c-009,ok,Recounted: 459
+compute__c-088,ok,Recomputed: 118
+mmlu__m-1851,debatable,"Whether agents can be sent abroad without Congress is arguable, and H and I are close to the key"
+mmlu__m-12070,ok,11.25 kWh out of 16.43 kWh is 68.5%
+mmlu__m-3703,debatable,Shielding (G) is also a standard explanation
+mmlu__m-1566,ok,Ejectment is the wrong remedy for a covenant
+mmlu__m-6621,debatable,"Some processing does raise isoflavone bioavailability (B), and the key defines flavonoids by flavonoids"
+mmlu__m-10809,ok,Matches Butler's text
+mmlu__m-10402,flawed,C and D also sort correctly
+mmlu__m-4634,ok,28 g of ethanol is 87.5 ml of whiskey
+mmlu__m-8978,flawed,Multiplying by 0.577 (G) is the same as dividing by 1.732 (H)
+mmlu__m-3084,debatable,The key needs a 10-generation assumption the question doesn't state
+mmlu__m-5818,flawed,"Cash is an asset, so G is also right"
+mmlu__m-5593,debatable,Specialist wording with more than one defensible reading
+mmlu__m-1175,ok,Fixtures were not subject to common-law larceny
+mmlu__m-12250,debatable,The receiver and phase error the key relies on aren't given
+mmlu__m-2417,flawed,The key (electrolyte metabolism) is outdated; E is the usual modern answer
+mmlu__m-5613,ok,"Higher rates raise the dollar, which raises imports"
+mmlu__m-9205,flawed,"The maximum is 6 m/s^2, so six options are impossible, not one"
+mmlu__m-10274,ok,Equilibrium is at L/3 = 3 cm
+mmlu__m-935,ok,A gift assignment of future profits is unenforceable
+mmlu__m-1572,debatable,Hart scholars disagree on whether the rule confers power
+mmlu__m-4953,debatable,The song is about who is the lawful king (C)
+mmlu__m-12132,ok,"Standard result, about 1,506 K"
+mmlu__m-4848,debatable,Perceived weakness on security (D) is a common reading
+mmlu__m-6721,ok,Standard textbook statement
+mmlu__m-11855,ok,"Exponent is garbled in every option, but the intended answer is clear"
+mmlu__m-11022,ok,Matches Aquinas's text
+mmlu__m-11073,ok,Matches Anscombe's text
+mmlu__m-5533,debatable,"Depends on income per person or per household, and on the source"
+mmlu__m-2146,flawed,Meta-analyses put job samples (D) above biographical inventories
+mmlu__m-1181,ok,Cash from a pawned item is not the stolen property
+mmlu__m-5445,ok,Matches the 2019 survey
+mmlu__m-1708,ok,No negligence caused the damage
+mmlu__m-1894,debatable,Petit theft (H) is the same crime under many statutes
+mmlu__m-5020,ok,Matches the passage; the depression came after the platform
+mmlu__m-2682,debatable,E is also a fair list of behavior therapy techniques
+mmlu__m-12235,debatable,Depends on property values that aren't given
+mmlu__m-11704,debatable,The problem doesn't give enough to work out an answer
+mmlu__m-10992,ok,Matches West's text
+mmlu__m-12026,ok,The chain formula gives 11.33 hp
+mmlu__m-11755,ok,Nearest option to the pressure-wave result on both faces
+mmlu__m-5045,debatable,North against South over slavery (G) is also defensible
+mmlu__m-7317,flawed,Testing whether a variable is endogenous (C) is the usual description of the test
+mmlu__m-5684,ok,Matches the Young Lives survey
+mmlu__m-2030,debatable,Deep processing (J) names the same effect
+mmlu__m-5377,flawed,Infertility from absent sperm (H) is the purpose of a vasectomy
+mmlu__m-1410,debatable,Sovereign immunity (C) is also a very weak defense for a city
+mmlu__m-6153,debatable,No objective basis in the question
+mmlu__m-9738,ok,Surface area decreases; the amount isn't given
+mmlu__m-7604,debatable,Several options are valid criticisms
+mmlu__m-5077,ok,Standard argument for desecuritization
+mmlu__m-11566,ok,Film condensation gives about 18.1 lb/hr-ft
+mmlu__m-1556,debatable,Case law would often support disclosure (F)
+mmlu__m-6215,flawed,Older adults also have smaller networks overall (C)
+mmlu__m-6320,flawed,"The key says all options are limitations, but they are false strengths"
+mmlu__m-999,debatable,The effect of the mistrial appeal on jeopardy is unclear
+mmlu__m-10070,flawed,The key ignores the half lost at the first polarizer
+mmlu__m-9745,ok,Recomputed: the two runs first differ by more than 30% at n = 30
+mmlu__m-755,debatable,Free samples are also taught as operant conditioning
+mmlu__m-1654,debatable,Apparent authority (B) can make the search valid
+mmlu__m-6444,ok,Ultrasound comes before aspiration in current guidelines
+mmlu__m-6455,flawed,Reduced glycogenesis (B) is also right
+mmlu__m-11486,flawed,A and F are the same function
+mmlu__m-4276,debatable,"The virial expansion gives about 0.64 with the data shown, not the key's 0.716"
+mmlu__m-9659,ok,The lens equation gives 36.2 mm
+mmlu__m-313,debatable,Corporate brands (A) also fits the definition
+mmlu__m-5214,ok,All are monotheistic
+mmlu__m-5670,debatable,Persuasion (G) is also not a usual research purpose
+mmlu__m-6491,ok,Treat the spreading infection first
+mmlu__m-4950,debatable,Earth not being the center (F) is the more direct conclusion
+mmlu__m-3656,flawed,"Pressure at 11 km is about 0.25 atm, not 0.72"
+mmlu__m-10993,flawed,The view described is war realism (J)
+mmlu__m-10817,flawed,G and H are the same counterexample
+mmlu__m-4505,flawed,Keq above one (F) is also right
+mmlu__m-6715,flawed,Parainfluenza (H) is the usual cause of croup
+mmlu__m-4088,flawed,T2 is 1/ln 4 = 0.721 s (D)
+mmlu__m-11579,flawed,The resistance is 8R (G)
+mmlu__m-6388,debatable,Vitamin A (F) is also linked to enamel defects
+mmlu__m-9685,flawed,"The key is a garbled time of day; 10,000 nm (C) is right"
+mmlu__m-934,debatable,G and I reach the same result for related reasons
+mmlu__m-8738,flawed,The integral as written is 0 (F)
+mmlu__m-6307,debatable,Several options are reasonable next steps
+mmlu__m-5393,debatable,Sperm whale clicks (F) are louder by peak level
+mmlu__m-11720,debatable,Depends on property values and a correlation that aren't given
+mmlu__m-12108,debatable,Depends on property values that aren't given
+mmlu__m-3990,debatable,Depends on a constant that isn't given
+mmlu__m-10458,flawed,Wrapping around (A) is the definition of integer overflow
+mmlu__m-1540,flawed,A confession to police is not admissible against a co-defendant as conspiracy
+mmlu__m-1702,debatable,The complexity of the rule (E) is the classic defense
+mmlu__m-495,debatable,Egoism (C) is a common answer
+mmlu__m-5726,flawed,The key describes abuse victims; B is the definition

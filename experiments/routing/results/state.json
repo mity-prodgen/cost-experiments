@@ -1,0 +1,558 @@
+{
+  "test": {
+    "name": "cheap",
+    "model": "claude-haiku-5-5",
+    "effort": "medium",
+    "status": "done",
+    "n": 5,
+    "worst_case_usd": 0.0281227,
+    "started_at": "2026-12-16T19:25:32+00:00",
+    "batch_id": "msgbatch_013Bg1HzYv9KoKAt91hR5bpt",
+    "submitted_at": "2026-12-16T19:25:32+00:00",
+    "counts": {
+      "canceled": 0,
+      "errored": 0,
+      "expired": 0,
+      "processing": 0,
+      "succeeded": 5
+    },
+    "completed_at": "2026-12-16T19:27:27+00:00",
+    "cost_usd": 0.0001471
+  },
+  "full": {
+    "name": "cheap",
+    "model": "claude-haiku-5-5",
+    "effort": "medium",
+    "status": "done",
+    "n": 1400,
+    "worst_case_usd": 5.234916,
+    "started_at": "2026-12-16T19:27:35+00:00",
+    "batch_id": "msgbatch_012d9r7sAnx8BHc7XUd26hWe",
+    "submitted_at": "2026-12-16T19:27:35+00:00",
+    "counts": {
+      "canceled": 0,
+      "errored": 0,
+      "expired": 0,
+      "processing": 0,
+      "succeeded": 1400
+    },
+    "completed_at": "2026-12-16T19:29:52+00:00",
+    "cost_usd": 0.031817200000000004
+  },
+  "calibrate": {
+    "name": "cheap",
+    "model": "claude-haiku-5-5",
+    "effort": "medium",
+    "status": "done",
+    "n": 240,
+    "worst_case_usd": 1.92723475,
+    "started_at": "2026-12-16T20:05:46+00:00",
+    "batch_id": "msgbatch_0148Eao6Kf6d98o6D69tA1Hq",
+    "submitted_at": "2026-12-16T20:05:46+00:00",
+    "counts": {
+      "canceled": 0,
+      "errored": 0,
+      "expired": 0,
+      "processing": 0,
+      "succeeded": 240
+    },
+    "completed_at": "2026-12-16T20:08:37+00:00",
+    "cost_usd": 0.23329175
+  },
+  "mmlu": {
+    "name": "cheap",
+    "model": "claude-haiku-5-5",
+    "effort": "medium",
+    "status": "done",
+    "n": 500,
+    "worst_case_usd": 4.025134,
+    "started_at": "2026-12-16T22:02:58+00:00",
+    "batch_id": "msgbatch_01SG8DDqmij7AjNZEt1sCcmg",
+    "submitted_at": "2026-12-16T22:02:59+00:00",
+    "counts": {
+      "canceled": 0,
+      "errored": 0,
+      "expired": 0,
+      "processing": 0,
+      "succeeded": 500
+    },
+    "completed_at": "2026-12-16T22:05:16+00:00",
+    "cost_usd": 0.048304900000000005
+  },
+  "strong_low/sample": {
+    "name": "strong_low",
+    "model": "claude-opus-5-5",
+    "effort": "low",
+    "status": "done",
+    "n": 40,
+    "worst_case_usd": 5.775128,
+    "started_at": "2026-12-16T22:35:27+00:00",
+    "batch_id": "msgbatch_01NxXcDo2yYeg2NrdJARBkwv",
+    "submitted_at": "2026-12-16T22:35:27+00:00",
+    "counts": {
+      "canceled": 0,
+      "errored": 0,
+      "expired": 0,
+      "processing": 0,
+      "succeeded": 40
+    },
+    "completed_at": "2026-12-16T22:36:57+00:00",
+    "cost_usd": 0.05922
+  },
+  "strong_high/sample": {
+    "name": "strong_high",
+    "model": "claude-opus-5-5",
+    "effort": "high",
+    "status": "done",
+    "n": 40,
+    "worst_case_usd": 5.775128,
+    "started_at": "2026-12-16T22:35:27+00:00",
+    "batch_id": "msgbatch_0178eGix7oXE3SqQJvrF9xAF",
+    "submitted_at": "2026-12-16T22:35:28+00:00",
+    "counts": {
+      "canceled": 0,
+      "errored": 0,
+      "expired": 0,
+      "processing": 0,
+      "succeeded": 40
+    },
+    "completed_at": "2026-12-16T22:37:14+00:00",
+    "cost_usd": 0.08159999999999999
+  },
+  "strong_low/part-01": {
+    "name": "strong_low",
+    "model": "claude-opus-5-5",
+    "effort": "low",
+    "status": "done",
+    "n": 1048,
+    "worst_case_usd": 29.423578,
+    "started_at": "2026-12-16T22:42:41+00:00",
+    "batch_id": "msgbatch_01KkGDM9LCfa5kcZKsQAPbdT",
+    "submitted_at": "2026-12-16T22:42:41+00:00",
+    "counts": {
+      "canceled": 0,
+      "errored": 0,
+      "expired": 0,
+      "processing": 0,
+      "succeeded": 1048
+    },
+    "completed_at": "2026-12-16T22:44:53+00:00",
+    "cost_usd": 0.31736
+  },
+  "strong_low/part-02": {
+    "name": "strong_low",
+    "model": "claude-opus-5-5",
+    "effort": "low",
+    "status": "done",
+    "n": 181,
+    "worst_case_usd": 29.142344,
+    "started_at": "2026-12-16T22:45:15+00:00",
+    "batch_id": "msgbatch_01DeX2PwJcJ5RTL3pcsn883E",
+    "submitted_at": "2026-12-16T22:45:16+00:00",
+    "counts": {
+      "canceled": 0,
+      "errored": 0,
+      "expired": 0,
+      "processing": 0,
+      "succeeded": 181
+    },
+    "completed_at": "2026-12-16T22:46:45+00:00",
+    "cost_usd": 0.185364
+  },
+  "strong_low/part-03": {
+    "name": "strong_low",
+    "model": "claude-opus-5-5",
+    "effort": "low",
+    "status": "done",
+    "n": 180,
+    "worst_case_usd": 28.994518,
+    "started_at": "2026-12-16T22:46:48+00:00",
+    "batch_id": "msgbatch_01H1bPTThRhcM5pFqbJk4UbW",
+    "submitted_at": "2026-12-16T22:46:48+00:00",
+    "counts": {
+      "canceled": 0,
+      "errored": 0,
+      "expired": 0,
+      "processing": 0,
+      "succeeded": 180
+    },
+    "completed_at": "2026-12-16T22:48:53+00:00",
+    "cost_usd": 0.499942
+  },
+  "strong_low/part-04": {
+    "name": "strong_low",
+    "model": "claude-opus-5-5",
+    "effort": "low",
+    "status": "done",
+    "n": 176,
+    "worst_case_usd": 28.515096,
+    "started_at": "2026-12-16T22:49:22+00:00",
+    "batch_id": "msgbatch_01CdL749J7MmaWdixP9z3D7F",
+    "submitted_at": "2026-12-16T22:49:23+00:00",
+    "counts": {
+      "canceled": 0,
+      "errored": 0,
+      "expired": 0,
+      "processing": 0,
+      "succeeded": 176
+    },
+    "completed_at": "2026-12-16T22:50:36+00:00",
+    "cost_usd": 0.265562
+  },
+  "strong_low/part-05": {
+    "name": "strong_low",
+    "model": "claude-opus-5-5",
+    "effort": "low",
+    "status": "done",
+    "n": 174,
+    "worst_case_usd": 28.187972,
+    "started_at": "2026-12-16T22:50:55+00:00",
+    "batch_id": "msgbatch_018wSZxyK7PSNAjFVLsTarv4",
+    "submitted_at": "2026-12-16T22:50:56+00:00",
+    "counts": {
+      "canceled": 0,
+      "errored": 0,
+      "expired": 0,
+      "processing": 0,
+      "succeeded": 174
+    },
+    "completed_at": "2026-12-16T22:52:44+00:00",
+    "cost_usd": 0.303568
+  },
+  "strong_low/part-06": {
+    "name": "strong_low",
+    "model": "claude-opus-5-5",
+    "effort": "low",
+    "status": "done",
+    "n": 101,
+    "worst_case_usd": 16.363364,
+    "started_at": "2026-12-16T22:52:59+00:00",
+    "batch_id": "msgbatch_01SffGKhcZvRreBhtKg1P8us",
+    "submitted_at": "2026-12-16T22:52:59+00:00",
+    "counts": {
+      "canceled": 0,
+      "errored": 0,
+      "expired": 0,
+      "processing": 0,
+      "succeeded": 101
+    },
+    "completed_at": "2026-12-16T22:54:49+00:00",
+    "cost_usd": 0.196268
+  },
+  "strong_high/part-01": {
+    "name": "strong_high",
+    "model": "claude-opus-5-5",
+    "effort": "high",
+    "status": "done",
+    "n": 1037,
+    "worst_case_usd": 27.65339,
+    "started_at": "2026-12-16T22:55:02+00:00",
+    "batch_id": "msgbatch_011zp3zK7RmKkVBKtB2BSRWt",
+    "submitted_at": "2026-12-16T22:55:03+00:00",
+    "counts": {
+      "canceled": 0,
+      "errored": 0,
+      "expired": 0,
+      "processing": 0,
+      "succeeded": 1037
+    },
+    "completed_at": "2026-12-16T22:58:12+00:00",
+    "cost_usd": 0.41714
+  },
+  "strong_high/part-02": {
+    "name": "strong_high",
+    "model": "claude-opus-5-5",
+    "effort": "high",
+    "status": "done",
+    "n": 169,
+    "worst_case_usd": 27.205502,
+    "started_at": "2026-12-16T22:58:37+00:00",
+    "batch_id": "msgbatch_01R1HrcSVPAftUBWivbMCTpY",
+    "submitted_at": "2026-12-16T22:58:38+00:00",
+    "counts": {
+      "canceled": 0,
+      "errored": 0,
+      "expired": 0,
+      "processing": 0,
+      "succeeded": 169
+    },
+    "completed_at": "2026-12-16T23:00:08+00:00",
+    "cost_usd": 0.150706
+  },
+  "strong_high/part-03": {
+    "name": "strong_high",
+    "model": "claude-opus-5-5",
+    "effort": "high",
+    "status": "done",
+    "n": 168,
+    "worst_case_usd": 27.054104,
+    "started_at": "2026-12-16T23:00:11+00:00",
+    "batch_id": "msgbatch_01LSeJmN3tggDp3iEbT52qTx",
+    "submitted_at": "2026-12-16T23:00:11+00:00",
+    "counts": {
+      "canceled": 0,
+      "errored": 0,
+      "expired": 0,
+      "processing": 0,
+      "succeeded": 168
+    },
+    "completed_at": "2026-12-16T23:02:18+00:00",
+    "cost_usd": 0.486466
+  },
+  "strong_high/part-04": {
+    "name": "strong_high",
+    "model": "claude-opus-5-5",
+    "effort": "high",
+    "status": "done",
+    "n": 165,
+    "worst_case_usd": 26.71936,
+    "started_at": "2026-12-16T23:02:44+00:00",
+    "batch_id": "msgbatch_01NEYiKtYKfN9FNrYikfcEd7",
+    "submitted_at": "2026-12-16T23:02:45+00:00",
+    "counts": {
+      "canceled": 0,
+      "errored": 165,
+      "expired": 0,
+      "processing": 0,
+      "succeeded": 0
+    },
+    "completed_at": "2026-12-16T23:04:23+00:00",
+    "cost_usd": 0.0
+  },
+  "strong_high/part-05": {
+    "name": "strong_high",
+    "model": "claude-opus-5-5",
+    "effort": "high",
+    "status": "done",
+    "n": 165,
+    "worst_case_usd": 26.71936,
+    "started_at": "2026-12-16T23:09:28+00:00",
+    "batch_id": "msgbatch_01D6wniB7ChtTYWPnj98tkRa",
+    "submitted_at": "2026-12-16T23:09:29+00:00",
+    "counts": {
+      "canceled": 0,
+      "errored": 0,
+      "expired": 0,
+      "processing": 0,
+      "succeeded": 165
+    },
+    "completed_at": "2026-12-16T23:12:00+00:00",
+    "cost_usd": 0.386418
+  },
+  "strong_high/part-06": {
+    "name": "strong_high",
+    "model": "claude-opus-5-5",
+    "effort": "high",
+    "status": "done",
+    "n": 162,
+    "worst_case_usd": 26.235796,
+    "started_at": "2026-12-16T23:12:02+00:00",
+    "batch_id": "msgbatch_01Ng8cNWa9pnNgYWe8VTNhC8",
+    "submitted_at": "2026-12-16T23:12:03+00:00",
+    "counts": {
+      "canceled": 0,
+      "errored": 0,
+      "expired": 0,
+      "processing": 0,
+      "succeeded": 162
+    },
+    "completed_at": "2026-12-16T23:14:27+00:00",
+    "cost_usd": 0.351162
+  },
+  "strong_high/part-07": {
+    "name": "strong_high",
+    "model": "claude-opus-5-5",
+    "effort": "high",
+    "status": "done",
+    "n": 159,
+    "worst_case_usd": 25.75872,
+    "started_at": "2026-12-16T23:14:37+00:00",
+    "batch_id": "msgbatch_01PyoRDRPKnnwJzSmK6mAArA",
+    "submitted_at": "2026-12-16T23:14:37+00:00",
+    "counts": {
+      "canceled": 0,
+      "errored": 0,
+      "expired": 0,
+      "processing": 0,
+      "succeeded": 159
+    },
+    "completed_at": "2026-12-16T23:16:32+00:00",
+    "cost_usd": 0.392882
+  },
+  "router_a/test": {
+    "name": "router_a",
+    "model": "claude-haiku-5-5",
+    "effort": "medium",
+    "prompt": "router_a_v1.md",
+    "prompt_sha256": "635df02af1d576bb9107bf092cda76438aa0e36b06cec284274923a01779c74d",
+    "status": "done",
+    "n": 5,
+    "worst_case_usd": 0.010316299999999999,
+    "started_at": "2026-12-17T00:15:12+00:00",
+    "batch_id": "msgbatch_01FrDxU8f82umD7boQyqsiVv",
+    "submitted_at": "2026-12-17T00:15:12+00:00",
+    "counts": {
+      "canceled": 0,
+      "errored": 0,
+      "expired": 0,
+      "processing": 0,
+      "succeeded": 5
+    },
+    "completed_at": "2026-12-17T00:17:23+00:00",
+    "cost_usd": 0.00033125
+  },
+  "router_b/test": {
+    "name": "router_b",
+    "model": "claude-haiku-5-5",
+    "effort": "medium",
+    "prompt": "router_b_v1.md",
+    "prompt_sha256": "988890b4ef48a58f5d03a481c1038e63070b6521d294d6a3a2c84f6f8fe10460",
+    "status": "done",
+    "n": 5,
+    "worst_case_usd": 0.0103059,
+    "started_at": "2026-12-17T00:15:12+00:00",
+    "batch_id": "msgbatch_014p94YNpbeTZVyA4N4dNcux",
+    "submitted_at": "2026-12-17T00:15:13+00:00",
+    "counts": {
+      "canceled": 0,
+      "errored": 0,
+      "expired": 0,
+      "processing": 0,
+      "succeeded": 5
+    },
+    "completed_at": "2026-12-17T00:17:08+00:00",
+    "cost_usd": 0.0003098
+  },
+  "router_a/run-1": {
+    "name": "router_a",
+    "model": "claude-haiku-5-5",
+    "effort": "medium",
+    "prompt": "router_a_v1.md",
+    "prompt_sha256": "635df02af1d576bb9107bf092cda76438aa0e36b06cec284274923a01779c74d",
+    "status": "done",
+    "n": 1900,
+    "worst_case_usd": 3.92674,
+    "started_at": "2026-12-17T00:17:47+00:00",
+    "batch_id": "msgbatch_01PKmwV2EY6Y4HHcpbqjdm8U",
+    "submitted_at": "2026-12-17T00:17:48+00:00",
+    "counts": {
+      "canceled": 0,
+      "errored": 0,
+      "expired": 0,
+      "processing": 0,
+      "succeeded": 1900
+    },
+    "completed_at": "2026-12-17T00:20:48+00:00",
+    "cost_usd": 0.11234865000000001
+  },
+  "router_a/run-2": {
+    "name": "router_a",
+    "model": "claude-haiku-5-5",
+    "effort": "medium",
+    "prompt": "router_a_v1.md",
+    "prompt_sha256": "635df02af1d576bb9107bf092cda76438aa0e36b06cec284274923a01779c74d",
+    "status": "done",
+    "n": 1900,
+    "worst_case_usd": 3.92674,
+    "started_at": "2026-12-17T00:17:48+00:00",
+    "batch_id": "msgbatch_01CMxdkgm4wZiQMVe5Y1hDQp",
+    "submitted_at": "2026-12-17T00:17:50+00:00",
+    "counts": {
+      "canceled": 0,
+      "errored": 0,
+      "expired": 0,
+      "processing": 0,
+      "succeeded": 1900
+    },
+    "completed_at": "2026-12-17T00:20:53+00:00",
+    "cost_usd": 0.11237215
+  },
+  "router_a/run-3": {
+    "name": "router_a",
+    "model": "claude-haiku-5-5",
+    "effort": "medium",
+    "prompt": "router_a_v1.md",
+    "prompt_sha256": "635df02af1d576bb9107bf092cda76438aa0e36b06cec284274923a01779c74d",
+    "status": "done",
+    "n": 1900,
+    "worst_case_usd": 3.92674,
+    "started_at": "2026-12-17T00:17:50+00:00",
+    "batch_id": "msgbatch_01YMZCEh86aXxTjS6a2eQ9QM",
+    "submitted_at": "2026-12-17T00:17:51+00:00",
+    "counts": {
+      "canceled": 0,
+      "errored": 0,
+      "expired": 0,
+      "processing": 0,
+      "succeeded": 1900
+    },
+    "completed_at": "2026-12-17T00:21:01+00:00",
+    "cost_usd": 0.11245915000000001
+  },
+  "router_b/run-1": {
+    "name": "router_b",
+    "model": "claude-haiku-5-5",
+    "effort": "medium",
+    "prompt": "router_b_v1.md",
+    "prompt_sha256": "988890b4ef48a58f5d03a481c1038e63070b6521d294d6a3a2c84f6f8fe10460",
+    "status": "done",
+    "n": 1900,
+    "worst_case_usd": 3.92243845,
+    "started_at": "2026-12-17T00:17:51+00:00",
+    "batch_id": "msgbatch_01YZcfMycChJg5UabximjxLh",
+    "submitted_at": "2026-12-17T00:17:53+00:00",
+    "counts": {
+      "canceled": 0,
+      "errored": 0,
+      "expired": 0,
+      "processing": 0,
+      "succeeded": 1900
+    },
+    "completed_at": "2026-12-17T00:20:57+00:00",
+    "cost_usd": 0.1260611
+  },
+  "router_b/run-2": {
+    "name": "router_b",
+    "model": "claude-haiku-5-5",
+    "effort": "medium",
+    "prompt": "router_b_v1.md",
+    "prompt_sha256": "988890b4ef48a58f5d03a481c1038e63070b6521d294d6a3a2c84f6f8fe10460",
+    "status": "done",
+    "n": 1900,
+    "worst_case_usd": 3.92243845,
+    "started_at": "2026-12-17T00:17:53+00:00",
+    "batch_id": "msgbatch_01B4WmGev5RyQdNNoZufsg8Q",
+    "submitted_at": "2026-12-17T00:17:54+00:00",
+    "counts": {
+      "canceled": 0,
+      "errored": 0,
+      "expired": 0,
+      "processing": 0,
+      "succeeded": 1900
+    },
+    "completed_at": "2026-12-17T00:20:48+00:00",
+    "cost_usd": 0.1276886
+  },
+  "router_b/run-3": {
+    "name": "router_b",
+    "model": "claude-haiku-5-5",
+    "effort": "medium",
+    "prompt": "router_b_v1.md",
+    "prompt_sha256": "988890b4ef48a58f5d03a481c1038e63070b6521d294d6a3a2c84f6f8fe10460",
+    "status": "done",
+    "n": 1900,
+    "worst_case_usd": 3.92243845,
+    "started_at": "2026-12-17T00:17:54+00:00",
+    "batch_id": "msgbatch_01NFPgacik48QYLfxkvCF4nj",
+    "submitted_at": "2026-12-17T00:17:55+00:00",
+    "counts": {
+      "canceled": 0,
+      "errored": 0,
+      "expired": 0,
+      "processing": 0,
+      "succeeded": 1900
+    },
+    "completed_at": "2026-12-17T00:20:57+00:00",
+    "cost_usd": 0.1258941
+  }
+}

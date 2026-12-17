@@ -11,7 +11,7 @@ This repo was renamed from `batch-processing-test`.
 | Cost per right answer | Is the cheapest model per token also the cheapest per correct answer? | [`experiments/thinking/`](experiments/thinking/) (same runs) | _link to come_ |
 | Fable vs Opus token use | Does Fable 5.2 spend more tokens than Opus 5.5? | [`experiments/fable-probe/`](experiments/fable-probe/) | _link to come_ |
 | Caching | Does prompt caching stack with the batch discount? | [`experiments/caching/`](experiments/caching/) | _link to come_ |
-| Routing (in progress) | What do mistakes cost when a router picks the model and effort level? | `experiments/routing/` | _link to come_ |
+| Routing | What do mistakes cost when a router picks the model and effort level? | [`experiments/routing/`](experiments/routing/) | _link to come_ |
 
 ## Experiment 1: what does the batch API save?
 

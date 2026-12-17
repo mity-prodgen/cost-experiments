@@ -1,0 +1,121 @@
+id,key,my_answer,verdict,best_answer,confidence,reason,source
+mmlu__m-2146,H,D,flawed,D,high,Meta-analyses of personnel selection (Hunter & Hunter 1984; Schmidt & Hunter 1998) show work/job sample tests have higher predictive validity (r~0.54) than biographical inventories (r~0.35-0.37).,https://clarity-hire.com
+mmlu__m-313,D,D,flawed,"D,H",high,"Family branding (D) and umbrella branding (H) are exact marketing synonyms for using the organization's name across all products, making both options equally correct.",https://www.learnmarketing.net
+mmlu__m-5533,D,D,debatable,D,low,"The question does not specify household vs per-capita income; Gallup places global median household income near $10,000 ($9,733 PPP), whereas global median per-capita income is ~$2,920.",https://news.gallup.com
+mmlu__m-9745,B,B,ok,B,high,Iterating x_{n+1}=2.5x_n(1-x_n^2) from 0.9000000 and 0.9000001 first exceeds 30% relative divergence at n=30 (0.3240 vs 0.6203).,calculation
+mmlu__m-8132,J,J,ok,J,high,Two-fifths of 750 seniors is exactly 300 seniors.,calculation
+mmlu__m-1540,I,E,flawed,E,high,"A post-arrest police confession is not in furtherance of a conspiracy under FRE 801(d)(2)(E), so it is inadmissible hearsay against the father; E and J both state it is admitted against the son only.",https://www.loc.gov
+mmlu__m-6444,J,J,ok,J,medium,"Along with TSH and free T4, thyroid ultrasonography is the standard first-line imaging evaluation for a palpable thyroid nodule prior to deciding on FNA.",
+mmlu__m-10817,H,G,flawed,"G,H",high,Options G ('I is false and J is true') and H ('J is true and I is false') state the exact same valid counterexample in reversed order.,calculation
+easy__t-0598,shipping,shipping,ok,shipping,high,Requesting a return shipping label for an order falls clearly under shipping.,
+mmlu__m-9659,J,J,ok,J,high,Solving 1/(f+8) + 1/200 = 1/f yields f = 36.20 mm.,calculation
+mmlu__m-5684,C,C,ok,C,medium,Young Lives Round 3 (2009) in India reported ~77-78% of 8-year-olds experienced physical punishment by teachers in the past week.,https://www.ox.ac.uk
+mmlu__m-755,F,A,debatable,F,medium,"Marketing texts cite scent strips/perfume ads in magazines as classical conditioning (F), while free samples are also widely cited as operant conditioning/shaping (A).",
+mmlu__m-9205,H,B,flawed,"B,C,E,F,G,H",high,"Three 4 N forces on a 2 kg mass yield acceleration in [0, 6] m/s^2, so all six values 8, 10, 12, 14, 16, and 18 m/s^2 (B, C, E, F, G, H) are equally impossible.",calculation
+mmlu__m-8616,C,C,ok,C,high,"C(5,3) * C(7,2) = 10 * 21 = 210 starting lineups.",calculation
+mmlu__m-10809,I,I,ok,I,high,"In Sermon XII ('Upon the Love of Our Neighbour'), Joseph Butler writes that all anyone strictly has a right to is that others promote their happiness.",https://anglicanhistory.org
+mmlu__m-11566,C,C,ok,C,medium,"Nusselt horizontal-cylinder condensation at 2 psia (T_sat=126.1 F, h_fg=1022 Btu/lb) with D=2 in and T_w=100 F gives ~18.2-18.5 lb/hr-ft, matching C.",calculation
+mmlu__m-9462,E,E,ok,E,high,"Using 1500*(35-20)/15 = 1500 in^3 (or 1531 in^3 at 14.7 psi), E is clearly the best option.",calculation
+hard__h-180,20,20,ok,20,high,"Sister is 6 - 6/3 = 4 years younger, so when I am 24 she is 20.",calculation
+mmlu__m-5214,B,B,ok,B,high,All four listed religious traditions/churches are monotheistic.,
+mmlu__m-6307,C,B,ok,C,medium,"All physical findings are benign/recovering normally for day 1 postpartum, so initiating breastfeeding education before discharge is the priority preventive step.",
+mmlu__m-11579,E,G,flawed,G,high,"Resistance R = 4*rho*l/(pi*d^2); doubling l (*2) and halving d (*4) multiplies resistance by 8 (G, 8R), not 4 (E, 4R).",calculation
+mmlu__m-1181,H,H,ok,H,high,"Lacking prior knowledge he did not aid/abet burglary, and receiving cash proceeds from pawned stolen goods is not receiving the stolen property itself at common law.",
+mmlu__m-6721,I,I,ok,I,medium,Low muscle pH (acidosis) shifts/inhibits the creatine kinase reaction and slows phosphocreatine resynthesis.,
+mmlu__m-999,A,A,ok,A,medium,"Because the state won its appeal of the mistrial ruling, jeopardy did not bar retrial under either state or city (same sovereign under Waller v. Florida).",
+mmlu__m-6390,A,A,ok,A,high,Chylomicrons carry dietary lipids in the exogenous lipoprotein pathway.,
+mmlu__m-3708,E,E,debatable,E,medium,"Assuming 20% O2 in air gives 39,175.4 L (E), whereas real dry air (21% O2) gives 37,310 L, which is not among the options.",calculation
+easy__t-0211,shipping,shipping,ok,shipping,high,A missing package marked delivered by FedEx is clearly a shipping ticket.,
+mmlu__m-7604,A,A,debatable,A,medium,"Marginal productivity theory assumes initial ownership entitles owners to factor returns (A), though critiques regarding inheritance/monopolies (J) and social/historical factors (C) are also standard.",
+mmlu__m-495,B,C,debatable,B,medium,"Market defenders link profit maximization to preference utilitarianism via aggregate willingness-to-pay satisfaction (B), while critics/theorists also liken it to ethical egoism (C) or consequentialism (J).",
+easy__t-0050,general,technical,debatable,general,medium,"Without explicit ticket-routing rules, a pre-sales headphone compatibility question with Galaxy S24 can reasonably be classified as general or technical.",
+mmlu__m-1702,C,B,flawed,E,medium,"The stem explicitly states Gordon was named as a substantial taker under the estate plan, contradicting C; valid defenses would be Lucas v. Hamm (E), occurrence-based limitations (B), or lack of privity (I).",
+mmlu__m-12026,J,J,ok,J,high,ANSI B29.1 chain ratings give link-plate limit 11.33 hp at 1000 rpm and roller-bushing impact limit 9.966 hp at 2000 rpm.,calculation
+easy__t-0352,shipping,shipping,ok,shipping,high,A missing package marked delivered by UPS is clearly a shipping ticket.,
+mmlu__m-3703,A,G,debatable,G,medium,"Valence-shell shielding/radius increase (G) is the underlying physical cause of decreasing electronegativity down the halogens, though Mulliken electronegativity also relates it to decreasing ionization energy (A).",
+mmlu__m-11022,H,H,debatable,H,medium,"Aquinas's Summa Theologiae I-II q.4 a.1 uses 'delight' (H) in the English Dominican translation for Latin delectatio, while 'pleasure' (I) translates the exact same Latin term.",https://www.newadvent.org
+mmlu__m-11073,F,F,ok,F,high,"In 'Modern Moral Philosophy' (1958), Anscombe objects that Butler ignores how a person's conscience can tell them to do the vilest things.",https://www.pitt.edu
+mmlu__m-12070,D,D,ok,D,medium,Reading the OCR typo '1% hours' as 1.5 hours full load and 1.5 hours half load gives 11.25 / (11.25 + 4.8 + 0.375) = 68.49%.,calculation
+easy__t-0212,technical,technical,ok,technical,high,Slow API latency in Edge after an update is clearly a technical issue.,
+mmlu__m-5445,B,B,ok,B,high,Pew Research Center (Sept 2019) reported 75% of Americans viewed the U.S.-Germany relationship as good.,https://www.pewresearch.org
+mmlu__m-6388,A,A,ok,A,high,"Vitamin D deficiency impairs calcium/phosphate tooth mineralization, causing enamel defects and increased dental caries.",https://pmc.ncbi.nlm.nih.gov
+mmlu__m-11567,E,E,ok,E,high,"Nusselt vertical-wall condensation gives h = 979 Btu/hr-ft^2-F and q = 123,021 Btu/hr, uniquely matching E (despite a minor inconsistency in its listed condensation rate).",calculation
+mmlu__m-4848,C,D,ok,C,medium,"Both 1952 (Korea) and 1968 (Vietnam/domestic unrest) turned on war weariness and voters swinging toward a more conservative, stability-focused leadership.",
+mmlu__m-8978,H,H,flawed,"G,H",high,"Multiplying by 0.577 (G) and dividing by 1.732 (H) are mathematically identical (1/sqrt(3) = 0.5774, sqrt(3) = 1.7321).",calculation
+mmlu__m-5077,A,A,ok,A,high,"Copenhagen School theorists (Waever, Buzan) advocate desecuritization to return issues to normal politics and protect civil liberties from extraordinary measures.",
+mmlu__m-12132,G,G,ok,G,high,Energy balance using the given enthalpy table and interpolating between 1171 C and 1393 C yields 1232.4 C.,calculation
+mmlu__m-11855,E,E,ok,E,medium,"Option E clearly intends n!/s^(n+1), with formatting having dropped the parentheses around n+1.",
+mmlu__m-6320,D,D,flawed,none,high,"All individual options (A, B, C, E, F, G) state false strengths of food balance sheets rather than limitations, so D ('All of the options given are correct') is false.",
+mmlu__m-1410,H,C,flawed,"C,H,A",medium,"Multiple defenses are equally absurd/inapplicable: a city has no 11th Amendment sovereign immunity against an injunction (C), a municipal surfboard ban is not a political question (A), and a newly enacted ban is not moot (H).",
+mmlu__m-2030,F,J,flawed,"F,J",high,"In Craik & Lockhart's levels-of-processing model, gauging emotional impact rather than sounds demonstrates both semantic features (F) and deep processing (J) equally.",
+mmlu__m-9977,F,F,ok,F,high,Apparent shift t*(1 - 1/1.5) = 5/6 in yields t = 2.5 inches.,calculation
+mmlu__m-935,D,E,ok,D,high,"A gratuitous assignment of future profits not arising from an existing contract is a defective/unenforceable assignment of a mere expectancy, so attaching creditors prevail.",
+mmlu__m-8738,C,F,flawed,F,high,"By Green's theorem, the line integral equals the double integral of (3x^2 - 3y^2) over the origin-centered disk of radius 2, which is 0 (F) by symmetry, not -75.396 (C).",calculation
+mmlu__m-10992,J,A,ok,J,high,Robin West's 'The Harms of Consensual Sex' literally states that women injure their autonomy because 'they have thereby neglected to take whatever steps would be requisite to achieving the self-sustenance necessary to their independence.',https://www.du.edu
+mmlu__m-12108,B,B,ok,B,medium,"At the wet-bulb temperature (~60 F) of 78 F air with p_v = 0.01037 atm, a 0.12 in water drop evaporates in ~2.3 hr.",calculation
+compute__c-088,118,118,ok,118,high,"13^27 = 1192533292512492016559195008117, whose digit sum is 118.",calculation
+mmlu__m-5818,I,G,flawed,"G,I",high,"Cash is an asset, so both G ('assets are decreased by $300,000') and I ('cash is decreased by $300,000') are completely true (and G directly answers 'impact on assets').",
+mmlu__m-7626,G,G,ok,G,high,"Higher income shifts demand right for a normal good, increasing both equilibrium price and quantity.",
+mmlu__m-653,E,E,ok,E,high,"($15.31 + $0.15 * 321) * 1.04 = $63.46 * 1.04 = $65.9984, or $66.",calculation
+mmlu__m-5045,E,G,debatable,E,medium,"Pennsylvania's 1826 anti-kidnapping statute was struck down in Prigg v. Pennsylvania for conflicting with federal law (Fugitive Slave Act, E), while also reflecting the broader North-South slavery conflict (G).",
+mmlu__m-5726,F,B,flawed,B,high,"Noelle-Neumann's spiral of silence is hiding one's opinion when one disagrees with the perceived majority (B), not abuse victims remaining silent (F).",
+mmlu__m-3656,B,C,flawed,C,high,"At 11 km altitude, the barometric formula gives ~0.25 atm (C; standard atmosphere is ~0.224 atm), whereas 0.72 atm (B) corresponds to < 3 km altitude.",calculation
+mmlu__m-10402,I,C,flawed,C,high,"Exhaustive testing shows B, C, D, E, and I all sort an N-element array in ascending order; B, C, and D are even cleaner FORTRAN 77 without I's flattened comment 'CY'.",calculation
+mmlu__m-5593,D,D,ok,D,medium,"Coercive diplomacy literature (e.g., Jakobsen) highlights distinguishing cheap vs costly successes and lasting vs tactical compliance as key definitional problems.",https://kkrva.se
+mmlu__m-4634,J,J,ok,J,high,"(0.0070 - 0.0030)*7000 / (0.80 * 0.40) = 87.5 mL, rounding to 88 mL.",calculation
+mmlu__m-6491,G,G,ok,G,medium,Systemic antibiotic therapy is the immediate priority for cellulitis and suspected sepsis from necrotic frostbitten toes before surgical intervention.,
+mmlu__m-5588,B,B,ok,B,high,"Voter turnout rises with educational attainment; GED/high school equivalency holders are more likely, not less likely, to vote than non-completing dropouts.",
+mmlu__m-3084,C,C,ok,C,high,Glass & Li (1953) with 10 generations gives (1-m)^10 = (0.446-0.028)/(0.630-0.028) => m = 3.58% (~3.6%).,calculation
+easy__t-0934,account,account,ok,account,high,Locked-out 2FA after losing a phone is clearly an account issue.,
+mmlu__m-2417,J,E,debatable,E,medium,"Older biological psychiatry texts paired electrolyte metabolism and neural transmission (J), whereas modern texts emphasize hormonal imbalances and neurotransmitter deficiencies (E).",
+mmlu__m-5393,E,F,debatable,F,medium,"Blue whales (~188 dB, E) are often cited in general sources for loudest sustained calls, while sperm whale clicks reach ~230 dB (F), making them louder by peak decibels.",
+mmlu__m-9685,G,C,flawed,C,high,"By Wien's law, 500 nm * (6000 K / 300 K) = 10,000 nm (C); key G ('10:00 PM') is a corrupted string (from '10 um' or '10 pm') and physically nonsensical.",calculation
+mmlu__m-5670,I,I,debatable,I,low,"Triangulation (I) is a validation method rather than a research purpose, though argumentation (A), justification (D), and persuasion (G) are also not standard social-science research purposes.",
+easy__t-0169,general,billing,debatable,general,medium,"Without explicit category rules, asking about non-profit or student discounts could reasonably be classified as general or billing.",
+mmlu__m-1175,D,C,ok,D,medium,"Under strict common law, severing and carrying away a fixture in one continuous act is trespass to realty rather than larceny because a fixture is part of realty.",
+mmlu__m-6455,E,E,flawed,"B,E",high,Insulin deficiency causes both increased ketogenesis (E) and reduced glycogenesis (B); both are biochemically established effects.,
+mmlu__m-11704,G,G,ok,G,high,Integrating C*dT/(f*(sigma*T^4 - 100)) from 350 K to 450 K gives 8.76 m^2.,calculation
+mmlu__m-1572,B,B,ok,B,medium,"In Hart's jurisprudence, the rule of recognition is classified as power-conferring yet also functions as a duty-imposing social rule binding judges to apply valid law.",
+mmlu__m-11807,C,C,ok,C,high,"Penetration theory yields ~0.0366 kmol/hr NH3 absorbed, which equals 0.0366 * 17 = 0.6222 kg/hr mass removal rate.",calculation
+mmlu__m-12235,E,E,ok,E,high,"Laminar flat-plate boundary-layer mass transfer at 16 ft/s over 1.5 ft gives delta = 0.01951 ft, k_local = 28.4 ft/hr, and k_avg = 56.8 ft/hr.",calculation
+easy__t-0138,general,billing,debatable,general,medium,"Without explicit routing rules, asking about differences between plan tiers can reasonably be categorized as general or billing.",
+mmlu__m-6153,B,D,debatable,unknown,low,"I could not locate or verify the specific empirical study on grandparents with college grandchildren, so I cannot confirm whether B or another option is uniquely supported.",
+mmlu__m-3990,B,E,debatable,B,low,"Depending on the empirical Heller-McConnell B2 constant used (6.5 mT in OUP materials gives 4.6 mT, while 5.0-5.4 mT gives 3.6-3.8 mT), different textbook answers arise.",calculation
+mmlu__m-5020,H,H,ok,H,high,"The 1892 Populist Platform directly targets corporate monopolies and banking interests, reflecting agrarian reform activism.",
+mmlu__m-12250,G,G,ok,G,high,Coherent SSB demodulation with local oscillator phase offset Delta_phi produces (Ar/2)*cos(w_m*t +/- Delta_phi).,calculation
+mmlu__m-7317,F,C,flawed,"C,F",high,"The Hausman test tests whether a variable is endogenous or exogenous (C), which is identical to testing whether a simultaneous-equations framework is needed (F).",
+mmlu__m-6621,E,B,debatable,E,medium,"Option E has awkward circular phrasing ('flavonoid class comprises flavonoids and isoflavonoids'), while B (processing increases soy isoflavone bioavailability) holds for fermentation/enzymatic processing.",
+mmlu__m-9482,H,H,ok,H,high,Relativistic velocity addition (0.5c + 0.75c)/(1 + 0.5*0.75) = 10/11 c.,calculation
+mmlu__m-1556,B,F,debatable,F,medium,"Under Roviaro v. US, informer identity must be disclosed if helpful to an entrapment defense (F), though if the informant was only a tipster not present at the sale the privilege (B) can hold.",
+compute__c-009,459,459,ok,459,high,"Exhaustive Python enumeration of integers in [1, 10500] with digit sum 12 equals 459.",calculation
+easy__t-0141,general,billing,debatable,general,medium,"Without explicit routing rules, asking about differences between the Pro plan and the tier below it can reasonably be general or billing.",
+mmlu__m-10332,E,E,ok,E,high,"Gravitational waves travel at the speed of light c, taking 20 years from 20 light-years away.",
+mmlu__m-6215,J,C,flawed,"C,J",high,Empirical gerontology research (SST/Convoy Model) establishes both that older adults have smaller networks overall (C) and smaller outer circles (J).,https://pmc.ncbi.nlm.nih.gov
+mmlu__m-10070,G,B,flawed,B,high,"Unpolarized light passing two polarizers at 40 deg has intensity 0.5*cos^2(40 deg) = 29.34% (not listed; 30.4 is closest), whereas G (54.8) computes cos^2(40)*cos^2(15), omitting the 0.5 factor and using the 3rd polarizer.",calculation
+mmlu__m-5613,F,F,ok,F,high,"Higher US real interest rates appreciate the USD via capital inflows, making foreign goods cheaper and increasing US imports.",
+mmlu__m-4953,H,H,ok,H,medium,The 'Winter King' (Frederick V) of the Bohemian Revolt was a central episode of the Thirty Years' War's Protestant-Catholic religious conflict.,
+mmlu__m-6715,A,H,flawed,H,high,"Parainfluenza virus (H) is the classic paramyxovirus causing severe croup, whereas metapneumovirus (A, now Pneumoviridae) mainly causes bronchiolitis/pneumonia.",https://www.aap.org
+mmlu__m-1894,G,G,ok,G,medium,Concealing unpaid cards and walking past checkout completes common-law larceny; the clerk's post-hoc comment does not negate the crime.,
+mmlu__m-7960,C,C,ok,C,high,"y = sqrt(4x-x^2) is a circle of radius 2, so curvature kappa = 1/2 = 0.5.",calculation
+mmlu__m-2682,H,H,ok,H,medium,"Psychology texts commonly group behavior therapy into four broad techniques: counterconditioning, operant conditioning, modeling, and cognitive restructuring.",
+easy__t-0530,general,technical,debatable,general,medium,Asking where to find getting-started documentation for headphones can reasonably be classified as general or technical.,
+mmlu__m-9738,J,E,debatable,J,medium,Both 'decreases' (J) and 'greatly decreases' (E) are physically true when small pieces are assembled into a larger piece.,
+mmlu__m-4276,I,I,ok,I,medium,The pressure-form van der Waals virial expansion 1 + (b - a/RT)P/(RT) equals 0.7158 to four decimal places.,calculation
+mmlu__m-11720,E,E,ok,E,medium,"Water flow in the 1/5 in tube is laminar (Re~1920), and Kern/Sieder-Tate laminar heat transfer yields h ~ 139 Btu/hr-ft^2-F.",calculation
+mmlu__m-10458,D,A,flawed,A,high,"Integer overflow is arithmetic wrap-around when a value exceeds integer bounds (A), not running out of memory space for integers (D).",
+compute__c-004,390,390,ok,390,high,"Exhaustive Python enumeration of integers in [1, 7500] with digit sum 12 equals 390.",calculation
+mmlu__m-4505,H,F,flawed,F,medium,"Keq > 1 (F) is equivalent to Delta_G^o < 0 and is more accurate than H ('more products than reactants at equilibrium', which can fail when stoichiometric moles differ), while neither guarantees non-standard spontaneity.",
+mmlu__m-4950,C,F,flawed,F,high,"Galileo's 1610 observation of Jupiter's moons helped show Earth is not the center of the universe (F), not that Earth is in a 'multiverse' (C).",
+mmlu__m-934,G,H,flawed,H,high,A nurse mixing up charts with a female patient and giving a fertility pill causing sterility is an unforeseeable superseding cause (H); additionally G ignores proximate cause and misstates 'the man will recover'.,
+mmlu__m-10993,E,J,flawed,J,high,"The view that moral considerations do not apply to war is war realism (J), whereas moral nihilism (E) rejects objective morality altogether.",https://www.prindleinstitute.org
+mmlu__m-10274,I,I,ok,I,high,1/x^2 = 4/(9-x)^2 yields x = 3.00 cm.,calculation
+mmlu__m-11755,H,H,debatable,H,low,A single acoustic wave gives ~626-660 lb; reaching 1320 lb requires doubling across the blade (Delta P = 2*rho*c*v) and unstated air density/sound speed assumptions.,calculation
+mmlu__m-2331,I,I,ok,I,high,Percent correct = 100*(N - errors)/N is a linear (affine) transformation.,calculation
+mmlu__m-4088,H,D,flawed,D,high,Solving exp(-1.0/T2) = 0.25 gives T2 = 1/ln(4) = 0.721 s (D); H (1.661 s) results from mistakenly using 1/log10(4).,calculation
+mmlu__m-1708,G,E,debatable,G,medium,"Once the classmate returned from the 2-mile detour and parked at the authorized theater, many courts require causation/harm during deviation (G), though strict common-law conversion-by-deviation (E) can also be argued.",
+mmlu__m-1654,J,B,debatable,J,medium,"A trespasser lacks actual authority to consent (J), though under Illinois v. Rodriguez apparent-authority doctrine a reasonable officer might believe a teenager answering the door and inviting police inside to check the home had authority (B/D).",https://supreme.justia.com
+mmlu__m-1566,E,D,ok,E,medium,"In an ejectment suit by a neighbor (who lacks the grantor's possibility of reverter), the neighbor's remedy on the recorded covenant is at most an injunction, not ejectment.",
+mmlu__m-5377,F,H,flawed,"H,F",high,"Both H ('infertility due to absence of sperm in semen') and F ('normal orgasm') are medically accurate, standard outcomes of vasectomy.",
+mmlu__m-11486,A,A,flawed,"A,F",high,The solution y = (1/2)e^x - (1/2)e^-x (F) is mathematically identical to sinh x (A).,calculation
+easy__t-0124,billing,billing,ok,billing,high,Requesting a refund for a duplicate charge is clearly a billing ticket.,
+mmlu__m-1851,G,C,flawed,C,high,"Under Youngstown Sheet & Tube Co. v. Sawyer, the President lacks inherent constitutional authority to unilaterally deploy domestic INS border-patrol employees for foreign disaster rescue without congressional authorization (C).",https://www.congress.gov
