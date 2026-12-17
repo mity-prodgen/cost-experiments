@@ -1,7 +1,13 @@
 # Routing by model and effort level
 
 Can a cheap model decide which questions need an expensive one, and what do the router's mistakes
-cost? Results are in [results/summary.md](results/summary.md).
+cost? Full results are in [results/summary.md](results/summary.md).
+
+**Main result:** letting Haiku answer first, then sending the answers it wasn't sure of to Opus at low
+effort, had the lowest total loss of any real strategy: $4.04 on 950 test questions, against $4.82 for
+sending everything to Opus low and $5.88 for sending everything to Haiku. Total loss is API cost plus an
+assumed $0.10 per wrong answer. The lead over Opus low held when questions with doubtful answer keys were
+removed. The lead over Haiku became uncertain.
 
 ## What was tested
 
@@ -32,7 +38,12 @@ and batch totals are in separate columns.
 verdict and reason for each question: Claude Opus 5.5 ([data/key_review.csv](data/key_review.csv)) and, blind,
 Gemini 4 Hydrogen at high effort ([data/key_review_gemini.csv](data/key_review_gemini.csv)). What Gemini was given, and the answers
 it wrote before judging the keys, are in [data/blind_review/](data/blind_review/). No person has checked
-either review. The summary shows the main result with and without the doubtful questions.
+either review. [data/spot_check.md](data/spot_check.md) is a blank sheet for a person to check the nine hard
+keys both reviews call flawed. The summary shows the main result with and without the doubtful questions.
+
+**Not a live router.** Every model answered every question first, and each router's decisions were then
+applied to the saved answers. A live router never sees what the other model would have said, so it can't
+show its own mistakes. The answers, router scores and token counts all come from real API calls.
 
 **One call per decision.** Every routing decision is a single, separate API call, with no voting or
 retries. For the cascade, that means Haiku answers first and a second Haiku call judges the answer.

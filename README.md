@@ -151,6 +151,7 @@ The prompt is identical for every provider: a one-sentence system instruction pl
 experiments/thinking/   experiment 2 (see below): run.py, configs.py, tasks.py, analyze.py, *_dataset.py, checks/
 experiments/fable-probe/ experiment 3 (see below): v1 pilot (probe.py) and v2 (v2/probe2.py, PLAN.md, checks/)
 experiments/caching/    experiment 4 (see below): run.py, arms.py, costing.py, summarize.py, data/guidelines.md, checks/
+experiments/routing/    experiment 5 (see below): answers.py, analysis.py, routers.py, outputs.py, key_review.py, prompts/, tests/
 run.py         orchestration: estimate, confirm, sync sample, submit, poll, save
 providers.py   the three provider clients and the shared prompt
 report.py      summary.md from recorded results + prices.yaml
@@ -463,6 +464,42 @@ reference-code salt, so it can't hit an old run's cache).
 | `raw/<provider>/sync.jsonl`, `<arm>_prewarm.jsonl` | the sync sample and the warm-up requests, same format |
 | `state.json` | run salt, batch ids, provider submit and end times, final counts, pre-warm times |
 | `estimate.json` | the pre-submission estimate from the sync samples |
+
+## Experiment 5: what do a router's mistakes cost?
+
+Everything is in [`experiments/routing/`](experiments/routing/), with its own
+[README](experiments/routing/README.md) for the method and rerun commands. A router sends easy
+questions to a cheap model and hard ones to an expensive one. This experiment puts a price on the
+times it gets that wrong.
+
+1,900 questions (the 1,000 tickets, 400 calculations and 500 from MMLU-Pro) went to Haiku 5.5 at
+medium effort and Opus 5.5 at low and high effort. Two routers, both Haiku, were then applied to the
+saved answers, so this was not a live system. Router A rates the question's difficulty. Router B
+rates its confidence in Haiku's answer. Half of the questions chose the thresholds.
+
+### Results (run of 2026-12-16 and 17 UTC)
+
+Total loss is API cost at standard prices plus an assumed $0.10 per wrong answer, on the 950
+questions in the other half. Both routers fall back to Opus low. Full tables are in
+[`experiments/routing/results/summary.md`](experiments/routing/results/summary.md).
+
+| Strategy | Right | API cost | Total loss |
+|---|---:|---:|---:|
+| Perfect router (knows every answer) | 925 | $0.22 | $2.72 |
+| **Router B, checks the answer** | **918.3** | **$0.87** | **$4.04** |
+| All Opus low | 920 | $1.82 | $4.82 |
+| Router A, reads the question | 911.7 | $1.23 | $5.06 |
+| All Haiku | 892 | $0.08 | $5.88 |
+| All Opus high | 910 | $2.29 | $6.29 |
+
+- **Router B beat all Opus low by $0.79** (95% interval $0.54 to $1.00). Router A did not beat it.
+- **Most of Router B's waste was caution.** It sent a third of the questions Haiku had right to Opus.
+- **It depends on what a wrong answer costs.** All Haiku was best up to $0.02, Router B from $0.03 to
+  $0.50, and all Opus low from $0.70.
+- **Many answer keys are doubtful.** Two AI reviews doubted 40 of the 65 hard questions between them.
+  Without doubtful questions, the lead over all Opus low held ($0.79 to $0.87), but the lead over all
+  Haiku became uncertain. No person has checked the reviews.
+- **Spend:** $5.12 in batches, which matches the billing dashboard to the cent.
 
 ## License
 
