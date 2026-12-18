@@ -2,6 +2,8 @@
 
 Part of [AI cost experiments](../../README.md). Run the commands from the repo's main folder, after the [setup](../../README.md#setup).
 
+**Post:** [Let the cheap model answer first](https://mitys.substack.com/p/let-the-cheap-model-answer-first).
+
 Can a cheap model decide which questions need an expensive one, and what do the router's mistakes
 cost? Full results are in [results/summary.md](results/summary.md).
 

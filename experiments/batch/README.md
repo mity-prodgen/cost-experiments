@@ -2,6 +2,8 @@
 
 Part of [AI cost experiments](../../README.md). The code and outputs for this one are in the main folder, so file paths here start from there. Run the commands from the repo's main folder, after the [setup](../../README.md#setup).
 
+**Post:** [Batch APIs at half price](https://mitys.substack.com/p/batch-apis-same-1000-requests-half).
+
 Sends the same 1,000 short support-ticket classification prompts through the batch
 APIs of Anthropic, OpenAI and Google Gemini, runs 20 of them synchronously for
 comparison, and reports what the workload cost at batch prices versus standard prices.

@@ -2,6 +2,8 @@
 
 Part of [AI cost experiments](../../README.md). Run the commands from the repo's main folder, after the [setup](../../README.md#setup).
 
+**Post:** [Does thinking buy accuracy?](https://mitys.substack.com/p/does-more-thinking-buy-accuracy) The cost per right answer results come from the same runs.
+
 Code and outputs live in [`experiments/thinking/`](./); the original
 [batch experiment](../batch/README.md) is untouched (the new code subclasses its provider clients and reuses
 its batch submit/poll/fetch, `prices.yaml` and cost helpers).

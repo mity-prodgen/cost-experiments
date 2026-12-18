@@ -2,6 +2,8 @@
 
 Part of [AI cost experiments](../../README.md). Run the commands from the repo's main folder, after the [setup](../../README.md#setup).
 
+**Post:** [Fable 5.2 vs Opus 5.5 token use](https://mitys.substack.com/p/does-fable-spend-more-tokens-than).
+
 Code and outputs live in [`experiments/fable-probe/`](./). It reuses
 experiment 2's batch harness and the root `prices.yaml`.
 

@@ -2,6 +2,8 @@
 
 Part of [AI cost experiments](../../README.md). Run the commands from the repo's main folder, after the [setup](../../README.md#setup).
 
+**Post:** [Batch plus prompt caching](https://mitys.substack.com/p/does-prompt-caching-stack-with-batch).
+
 Code and outputs live in [`experiments/caching/`](./). It reuses the root
 provider clients (batch submit, poll and fetch), `prices.yaml` (now with cache rates, and
 Gemini's 2027 rates next to its promotional ones) and the verify-totals approach of the
