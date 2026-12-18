@@ -7,12 +7,11 @@ This repo was renamed from `batch-processing-test`.
 
 | Experiment | Question tested | Short answer | Post |
 |---|---|---|---|
-| 1. [Batch](experiments/batch/README.md) | What does a workload cost through the batch APIs versus standard calls? | Half as much at Anthropic, OpenAI and Google. Each batch of 1,000 finished in under 4 minutes. | _link to come_ |
-| 2. [Thinking](experiments/thinking/README.md) | Does more thinking buy accuracy? | On long calculations, yes, for 2 to 5 cents per extra right answer until accuracy nears 100%. On simple tickets, no. | _link to come_ |
-| 2. [Cost per right answer](experiments/thinking/README.md) (same runs) | Is the cheapest model per token also the cheapest per correct answer? | No. Gemini had the lowest token prices but wasn't cheapest per right answer on any of the four tasks. | _link to come_ |
-| 3. [Fable vs Opus token use](experiments/fable-probe/README.md) | Does Fable 5.2 spend more tokens than Opus 5.5? | About the same overall at default settings, but about 1.5 times as many on coding. | _link to come_ |
-| 4. [Caching](experiments/caching/README.md) | Does prompt caching stack with the batch discount? | Yes. Together they cut costs 92 to 95% at Anthropic and OpenAI. At Gemini, few requests hit the cache. | _link to come_ |
-| 5. [Routing](experiments/routing/README.md) | What do mistakes cost when a router picks the model and effort level? | Letting Haiku answer first and sending its unsure answers to Opus had the lowest total cost, counting 10 cents per wrong answer. | _link to come_ |
+| 1. [Batch](experiments/batch/README.md) | What does a workload cost through the batch APIs versus standard calls? | Half as much at Anthropic, OpenAI and Google. Each batch of 1,000 finished in under 4 minutes. | [Batch APIs at half price](https://mitys.substack.com/p/batch-apis-same-1000-requests-half) |
+| 2. [Thinking](experiments/thinking/README.md) | Does more thinking buy accuracy? | On long calculations, yes, for 2 to 5 cents per extra right answer until accuracy nears 100%. On simple tickets, no. | [Does thinking buy accuracy?](https://mitys.substack.com/p/does-more-thinking-buy-accuracy) |
+| 3. [Fable vs Opus token use](experiments/fable-probe/README.md) | Does Fable 5.2 spend more tokens than Opus 5.5? | About the same overall at default settings, but about 1.5 times as many on coding. | [Fable 5.2 vs Opus 5.5 token use](https://mitys.substack.com/p/does-fable-spend-more-tokens-than) |
+| 4. [Caching](experiments/caching/README.md) | Does prompt caching stack with the batch discount? | Yes. Together they cut costs 92 to 95% at Anthropic and OpenAI. At Gemini, few requests hit the cache. | [Batch plus prompt caching](https://mitys.substack.com/p/does-prompt-caching-stack-with-batch) |
+| 5. [Routing](experiments/routing/README.md) | What do mistakes cost when a router picks the model and effort level? | Letting Haiku answer first and sending its unsure answers to Opus had the lowest total cost, counting 10 cents per wrong answer. | [Let the cheap model answer first](https://mitys.substack.com/p/let-the-cheap-model-answer-first) |
 
 These are the results of single runs on specific workloads. The experiment READMEs give the limits.
 
